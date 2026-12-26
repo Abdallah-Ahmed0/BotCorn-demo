@@ -2,7 +2,7 @@
 
 **Describe your mood, get a movie.** A full-stack movie recommender with user accounts and personal libraries, containerized and deployed on AWS.
 
-**[▶ Live demo](https://d1w4j2b71qtpz4.cloudfront.net)**
+**[▶ Live demo](http://botcorn.ocry.com)**
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
